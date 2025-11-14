@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690799532974",
+    "project_id": "lovec-6fe03",
+    "storage_bucket": "lovec-6fe03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690799532974:android:6989d1a0302103abb7863f",
+        "android_client_info": {
+          "package_name": "com.example.lovecalculator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-WKrRYNdYx2ErZ4VgskKiL_70GPjtNrU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
